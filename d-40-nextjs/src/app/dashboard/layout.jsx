@@ -18,9 +18,10 @@ const layout = ({children}) => {
     <label htmlFor="my-drawer-3" aria-label="close sidebar" className="drawer-overlay"></label>
     <ul className="menu bg-base-200 min-h-full w-80 p-4">
       {/* Sidebar content here */}
-      <li><Link className={path === '/dashboard' ? 'text-blue-400' : ''} href="/dashboard">DashBoard</Link></li>
-      <li><Link className={path === '/dashboard/profile' ? 'text-blue-400' : ''} href="/dashboard/profile">Profile</Link></li>
-      <li><Link className={path === '/dashboard/setting' ? 'text-blue-400' : ''} href="/dashboard/setting">Settings</Link></li>
+      <li><Link className={path === '/dashboard' ? 'btn btn-primary mt-1' : 'btn btn-primary btn-outline mt-1'} href="/dashboard">DashBoard</Link></li>
+      <li><Link className={path === '/dashboard/profile' ? 'btn btn-primary mt-1' : 'btn btn-primary btn-outline mt-1'} href="/dashboard/profile">Profile</Link></li>
+      <li><Link className={path === '/dashboard/setting' ? 'btn btn-primary mt-1' : 'btn btn-primary btn-outline mt-1'} href="/dashboard/setting">Settings</Link></li>
+
       
 
 

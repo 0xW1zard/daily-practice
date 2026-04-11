@@ -13,7 +13,7 @@ const Navbar = () => {
         <li><Link className={pathname === '/about/dev' ? 'text-blue-400' : ''} href='/about/dev'>dev</Link></li>
         <li><Link className={pathname === '/dashboard' ? 'text-blue-400' : ''} href='/dashboard'>dashboard</Link></li>
         <li><Link className={pathname === '/users' ? 'text-blue-400' : ''} href='/users'>Users</Link></li>
-
+        <li><Link className={pathname === '/foods' ? 'text-blue-400' : ''} href='/foods'>Foods</Link></li>
 
     </>
 
